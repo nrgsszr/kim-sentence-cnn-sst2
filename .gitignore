@@ -1,0 +1,12 @@
+__pycache__/
+.venv/
+.ipynb_checkpoints/
+.pytest_cache/
+.sst2_data/
+sst2_data/
+*.bin
+*.bin.gz
+*.pt
+*.pth
+.env
+.env.*
